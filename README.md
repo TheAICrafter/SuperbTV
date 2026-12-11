@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="CleanPlayPC/logo.png" alt="Superb TV" width="420" />
+  <img src="logo.png" alt="Superb TV" width="420" />
 </p>
 
 <h1 align="center">Superb IPTV Player</h1>
