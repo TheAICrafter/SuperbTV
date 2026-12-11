@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" alt="Superb TV" width="420" />
+  <img src="log2.png" alt="Superb TV" width="420" />
 </p>
 
 <h1 align="center">Superb IPTV Player</h1>
