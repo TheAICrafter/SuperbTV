@@ -2,8 +2,6 @@
   <img src="log2.jpeg" alt="Superb TV" width="720" height="270" />
 </p>
 
-<h1 align="center">Superb IPTV Player</h1>
-
 <p align="center">
   <strong>Ultra-lightweight, native IPTV player for Windows &amp; Android TV / Fire TV.</strong><br/>
   TiviMate-inspired 3-column interface. Native hardware decoding. ~70 MB RAM while streaming. Zero bloat.
