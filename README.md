@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Ultra-lightweight, native IPTV player for Windows &amp; Android TV / Fire TV.</strong><br/>
-  TiviMate-inspired 3-column interface. Native hardware decoding. ~70 MB RAM while streaming. Zero bloat.
+  TiviMate-inspired 3-column interface. Native hardware decoding. ~70 MB RAM while streaming.
 </p>
 
 <p align="center">
